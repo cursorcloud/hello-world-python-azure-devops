@@ -1,0 +1,2 @@
+# Projeto Hello World - sem dependências externas
+requests
